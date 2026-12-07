@@ -4,7 +4,7 @@ From Stdlib Require Import List Lia.
 Import ListNotations.
 
 (*should not be defined in this random file*)
-#[local] Abbreviation Reflects x := (BoolSpec x (~x)).
+#[local] Notation Reflects x := (BoolSpec x (~x)).
 
 #[local] Lemma Reflects_iff P Q b :
   Reflects P b ->
